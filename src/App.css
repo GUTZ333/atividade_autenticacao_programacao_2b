@@ -1,0 +1,26 @@
+#container {
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  display: flex;
+  gap: 20px;
+  text-align: center;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-weight: bold;
+  font-size: small;
+  color: #fff;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+#sign-in {
+  width: 400px;
+  height: 400px;
+  background-color: #7C7B7B;
+  padding: 5px;
+}
+
+input {
+  outline: none;
+}
