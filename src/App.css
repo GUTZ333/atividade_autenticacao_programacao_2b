@@ -21,6 +21,28 @@
   padding: 5px;
 }
 
+form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 1.5px;
+  gap: 5px;
+}
+
 input {
   outline: none;
+  border: none;
+  box-shadow: 2px 2px 2px #000;
+  border-radius: 5px;
+}
+
+#check-connector {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-right: auto;
+}
+
+#forgot-password {
+  text-decoration: none;
 }
