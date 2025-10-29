@@ -17,10 +17,13 @@ function App() {
 
             <div id='check-connector'>
               <input type="checkbox" id='connector' />
-              <label htmlFor="connector">Manter conectado</label>
+              <label htmlFor="connector">stay connected</label>
             </div>
 
-            <a href='#' id='forgot-password'>esqueceu a senha?</a>
+            <a href='/sign-up' id='sign-up-link'>sign-up</a>
+            {/* <a href='#' id='sign-up'>sign up</a> */}
+
+            <button type="submit">Sign IN</button>
           </form>
         </div>
       </div>

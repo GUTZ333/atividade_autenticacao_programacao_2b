@@ -19,6 +19,7 @@
   height: 400px;
   background-color: #7C7B7B;
   padding: 5px;
+  border-radius: 5px;
 }
 
 form {
@@ -26,14 +27,26 @@ form {
   flex-direction: column;
   text-align: left;
   padding: 1.5px;
-  gap: 5px;
+  gap: 10px;
 }
 
 input {
   outline: none;
   border: none;
-  box-shadow: 2px 2px 2px #000;
+  box-shadow: 1.1px 1.1px 1.1px #000;
   border-radius: 5px;
+}
+
+button {
+  outline: none;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 0;
+  box-shadow: 1.1px 1.1px 1.1px #000;
+  font-size: 1em;
+  font-weight: bold;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  padding: 3px;
 }
 
 #check-connector {
@@ -43,6 +56,6 @@ input {
   margin-right: auto;
 }
 
-#forgot-password {
+#sign-up-link {
   text-decoration: none;
 }
